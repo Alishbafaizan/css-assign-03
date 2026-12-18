@@ -1,117 +1,971 @@
-@media screen and (768px<=width) {
-
+@media screen and (width<1350px) {
     .nav{
-        display: flex;
-        align-items: center;
-        /* background-color: aquamarine; */
+        width: 90%;
     }
-    .mobnav {
-        display: none;
+    .sec5up{
+        width: 90%;
     }
-
+    .borderline{
+        width: 100%;
+    }
+    .ek{
+        width: 97%;
+    }
+    .do{
+        width: 80%;
+        position: relative;
+        left: 30px;
+    }
+    .foot{
+        width: 95%;
+    }
+.high{
+    width: 90%;
 }
-
-@media screen and (768px<= width){
-.foot1{
-  display: flex;
-  justify-content: space-evenly;
-    }
-}
-
-@media screen and (768px> width) {
-
-    .nav {
-        display: none;
-    }
-
-    .mobnav {
-        display: flex;
-        width: 750px;
-        justify-content: space-between;
-        /* background-color: aqua; */
-        margin: 0 auto;
-        padding: 10px;
-    }
-
     .section1 {
-        width: 750px;
-        margin: 0 auto;
+        width: 1000px;
+    }
+    .foot1{
+       width: 95%;
+    }
+    .foot1 div{
+        display: flex;
+    }
+    .section3{
+        width: 1000px;
+    }
+        .up{
+    padding: 0;
+    }
+    .updown{
+        width: 100%;
+        height: 90%;
+    }
+    .bold{
+    font-size: 2.8rem;
+    }
+    .leftimage{
+        width:50%;
+        height: 100%;
+        justify-content: flex-end;
+    }
+    .leftimage>img{
+        width: 80%;
+        height: 100%;
+    }
+    .down{
+        width:100%;
+    }
+
+}
+
+@media screen and (width<1100px) {
+
+    .sec4{
+        margin-top: 20px;
+        height: 600px;
+    }
+    .section1 {
+        width: 800px;
     }
 
     .top1,
     .top2,
     .bottom1 {
         font-size: 4.5rem;
+    }
+    .up{
+    padding: 0;
+    }
+    .updown{
+        width: 100%;
+    }
+        .down{
+        width:90%;
+    }
+    .sec7{
+        width:90%;
+    }
+}
+@media screen and (width<=1024px){
+    .footdown{
         display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
+        flex-direction: column;
+    }
+}
+
+@media screen and (767px< width<1000px) {
+    .inquire{
+        display: none;
+    }
+    .footup{
+        padding: 0px 10px;
+    }
+    .section2>div{
+        height: 300px;
+    }
+    .button2>span {
+        display: none;
     }
 
-    .top2>.best {
+    .section1 {
+        width: 600px;
+    }
+
+    .section1>div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .top1,.top2,.bottom1 {
+        /* background-color: cadetblue; */
+        line-height: 0px;
+        display: flex;
+        gap: 0px;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+        height: 170px;
+        font-size: 4rem;
+    }
+        .section3{
+        width:700px;
+    }
+    .updown{
+        width: 100%;
+        height: 95%;
+    }
+    .bold{
+        width:100%;
+        height: 100%;
+    font-size: 2.8rem;
+    }
+    .leftimage{
         display: none;
+    }
+
+    .bottom1{
+        height: 100px;
+        /* background-color: bisque; */
+
+    }
+    .bottom2{
+        margin: 0 auto;
+    }
+    .foot1>div{
+        flex-direction: column;
+    }
+    .tail5{
+        position: relative;
+        top: 25px;
+    }
+    .down{
+        width: 100%;
+    }
+    .bgimage>div{
+        height:450px;
+    }
+    .sidebgtext{      
+        position: absolute;
+        top: 400px;
+        width: 100%;
+        /* background-color: blue; */
+    }
+    .whole{
+        margin-top: 300px;
+    }
+    .sidebox{
+        position: relative;
+        bottom: 25px;
+    }
+}
+@media screen and (width<=885px) {
+.serve,.heigh{
+    display: none;
+}
+.aag{
+    /* background-color: aqua; */
+    width: 100%;
+}
+}
+
+@media screen and (width<=767px) {
+.cursivebelow {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.exlarge>span{
+    display: inline-block;
+}
+.exlarge{
+    font-size: 4rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+        .sidebgtext{      
+        position: absolute;
+        top: 450px;
+        width: 100%;
+        /* background-color: blue; */
+    }
+    .bgimage>div{
+        width: 300px;
+    }
+    .whole{
+        margin-top: 300px;
+    }
+       .sec4{
+        margin-top: 20px;
+        height: 400px;
+    }
+    .sidebox{
+        position: relative;
+        bottom: 25px;
+    }
+    .section2>div{
+        height: 400px;
+    }
+        .section1 {
+        width: 600px;
+    }
+
+    .section1>div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .top1,.top2,.bottom1 {
+        /* background-color: cadetblue; */
+        line-height: 0px;
+        display: flex;
+        gap: 0px;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+        height: 170px;
+        font-size: 4rem;
+    }
+
+    .bottom1{
+        height: 100px;
+        /* background-color: bisque; */
+
+    }
+    .bottom2{
+        margin: 0 auto;
+    }
+    .left>.sidetext {
+        display: none;
+    }
+
+    .left>.button {
+        display: flex;
+    }
+
+    .right {
+        display: none;
+    }
+
+    .nav {
+        display: flex;
+        justify-content: space-between;
     }
 
     .center {
         width: 25%;
-        padding-right: 10px;
     }
-    .foot1{
+
+        .foot1{
+            align-items: flex-start;
+       flex-direction: column;
+       height: 150px;
+    }
+    .foot1>div{
+       justify-content: space-between;
+       /* background-color: bisque; */
+       width: 100%;
+    }
+    .section3{
+        width: 600px;
+    }
+.up{
+    width: 100%;
+}
+    .updown{
+        width: 100%;
+    }
+    .bold{
+        width: 100%;
+    }
+    .leftimage{
+        display: none;
+    }
+    .inquire{
+        display: none;
+    }
+}
+@media screen and (width<600px){
+           .sec4{
+        height: 400px;
+    }
+            .sidebgtext{   
+        /* position: absolute; */
+        top: 300px;
+        width: 100%;
+        /* background-color: blue; */
+    }
+    .bgimage>div{
+        /* width:100%; */
+        display: block;
+        height: 400px;
+    }
+    .whole{
+        margin-top: 650px;
+    }
+    .sidebox{
+        margin-top: 430px;
+                position: absolute;
+        top: 400px;
+        width: 100%;
+    }
+    .section2>div{
+        height: 300px;
+    }
+    .section1{
+        width: 400px;
+    }
+   .section1>div {
+    gap: 40px;       
+    }
+    .bottom1>img{
+        margin-top: 40px;
+        /* background-color: rgb(174, 153, 193); */
+    }
+      .bottom2{
+        margin-top: 20px;
+        margin-bottom: 30px;
+        /* background-color: aqua; */
+    }
+            .section3{
+        width: 400px;
+    }
+    .up{
+        width: 100%;
+    }
+    .updown{
+        height: 90%;
+    }
+    .bold{
+        width: 100%;
+    font-size: 2.3rem;
+    }
+    .leftimage{
+        display: none;
+    }
+}
+
+@media screen and (width <=400px) {
+.exlarge{
+    font-size: 3rem;
+}
+               .sec4{
+        height: 400px;
+    }
+      .sidebox{
+        margin-top: 450px;
+    }
+    .whole{
+        margin-top:630px ;
+    }
+
+                .section3{
+        width: 400px;
+    }
+    .up{
+        width: 100%;
+    }
+    .bold{
+        width: 100%;
+    font-size: 2.2rem;
+    }
+    .leftimage{
+        display: none;
+    }
+    .button {
+        width: 100%;
         display: flex;
         flex-wrap: wrap;
-        width: 750px;
+        justify-content: center;
+        border-radius: 15px;
         /* background-color: aquamarine; */
     }
-    .tail1,.tail4{
-        margin-left: 10px;
+            .section3{
+        width:300px;
     }
-}
-
-@media screen and (425px<= width) {
-    .bottom2 {
-         margin-top: 30px;
+    .bold{
+        width: 80%;
+    font-size: 2.1rem;
     }
-}
-
-@media screen and (425px> width) {
-    .mobnav {
-        width: 690px;
-    }
-
-    .section1 {
-        width: 690px;
+    .nav {
         display: flex;
-        flex-wrap: nowrap;
+        justify-content: space-around;
     }
 
-    .top1,
-    .top2,
-    .bottom1 {
-        /* background-color: bisque; */
-        font-size: 4rem;
+    .center {
+        /* background-color: rgb(17, 182, 44); */
     }
-
-    .bottom2 {
-        /* background-color: rgb(146, 186, 35); */
-         line-height: 10px;
-         margin-top: 50px;
+    .section1>div{
+        row-gap: 0;
     }
-}
-
-@media screen and (375px> width) {
-    .mobnav {
-        width: 590px;
-    }
-
-    .section1 {
-        width: 580px;
-        display: flex;
-        flex-wrap: nowrap;
-    }
-
-    .top1,
-    .top2,
-    .bottom1 {
-        /* background-color: bisque; */
+    .top1,.top2,.bottom1 {
         font-size: 3.2rem;
     }
+     .bottom1{
+        /* background-color: bisque; */
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: space-around;
+    } 
+    .bottom2>button{
+        padding: 15px 30px;
+    }
+    .foot1{
+        width: 100%;
+        /* background-color: aquamarine; */
+    }
+    .tail1>span,
+.tail2>span,
+.tail3>span,
+.tail4>span,
+.tail5>span{
+    font-size: 0.9rem;
+    }
+        .tail1 img,
+.tail2 img,
+.tail3 img,
+.tail4 img,
+.tail5 img{
+    padding-left: 10px;
+    width:40px;
+    height: 30px;
+}
+            .section3{
+        width: 350px;
+        justify-content: flex-start;
+    }
+    .up{
+        width: 100%;
+    }
+    .updown{
+        height: 90%;
+    }
+    .bold{
+        width: 100%;
+    font-size: 2.1rem;
+    }
+    .leftimage{
+        display: none;
+    }
+}
+
+@media screen and (width<400px){
+    .section1{
+        width: 300px;
+    }
+    .top1>img,.top2>img,.bottom1>img{
+        display: none;
+    } 
+
+}
+@media screen and (width<360px){
+    .section1{
+        width: 300px;
+    }
+               .sec4{
+        height: 400px;
+    }
+    .top1>img,.top2>img,.bottom1>img{
+        display: none;
+    } 
+                .section3{
+        width: 350px;
+        height:850px;
+        justify-content: flex-start;
+    }
+    .up{
+        width: 100%;
+    }
+    .updown{
+        height: 90%;
+    }
+    .bold{
+        width: 100%;
+    font-size: 1.7rem;
+    }
+    .leftimage{
+        display: none;
+    }
+
+}
+@media screen and (width <=290px) {
+
+    .nav {
+        display: flex;
+        padding: 5px 5px;
+        justify-content: space-between;
+    }
+
+    .center>div {
+        font-size: 1.5rem;
+    }
+
+    .center {
+        width: 60%;
+    }
+
+}
+
+@media screen and (width <261px) {
+
+    .left {
+        width: 30%;
+    }
+
+    .button {
+        padding: 5px 5px;
+        width: 100%;
+    }
+
+}
+
+@media screen and (width <213px) {
+
+    .left {
+        width: 40%;
+    }
+
+    .button {
+        padding: 5px 5px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .button>span {
+        /* background-color: brown; */
+        font-size: 0.8rem;
+    }
+
+    .button div {
+        width: 1rem;
+        /* background-color: blueviolet; */
+    }
+
+    .center>div {
+        font-size: 1.2rem;
+    }
+
+}
+
+@media screen and (width <167px) {
+
+    .button {
+        padding: 5px 5px;
+        width: 90%;
+        padding: 7px 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    .button>diV {
+        display: none;
+    }
+
+    .center {
+        width: 55%;
+        padding: 10px;
+    }
+
+    .center>div {
+        font-size: 1rem;
+    }
+
+}
+
+
+@media screen and (width<=1400px) {
+.first{
+    width: 150px;
+    /* background-color: aqua; */
+}
+.firstdown>img{
+    width: 100%;
+    height: 100%;
+}
+    
+}
+
+     @media screen and (width<=1300px){
+        .cards{
+            width: 80%;
+            height: auto;
+        }
+        .heavy {
+    font-size: 5.5rem;
+
+     }
+     .short {
+    font-size: 0.75rem;
+     }
+    }
+         @media screen and (width<=1200px){
+        .pehla{
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+         @media screen and (width<=1101px){
+        .heavy {
+    font-size: 4.5rem;
+
+     }
+     .short {
+    font-size: 0.75rem;
+     }
+    }
+    @media screen and (width<=960px){
+.large{
+    width: 70%;
+    /* background-color: yellow; */
+}
+    }
+             @media screen and (width<=937px){
+                .cards{
+                    justify-content: center;
+                    width: 88%;
+                    flex-wrap: wrap;
+                }
+                .card1{
+                    width: 150px;
+                    height: 130px;
+                }
+        .heavy {
+    font-size: 4rem;
+
+     }
+     .short {
+    font-size: 0.75rem;
+     }
+    }
+    @media screen and (width<=875px){
+        .dosra{
+            width: 60%;
+            margin: 0 auto;
+            /* background-color: bisque; */
+            gap: 0px;
+        }
+        .architect{
+            width:50%;
+            margin-bottom: 5px;
+        }
+    }
+@media screen and (width<=800px){
+.large {
+    font-size: 3rem;
+    width: 60%;
+    /* background-color: chocolate; */
+}
+}
+
+    @media screen and (width<=725px) {
+        .firstup>div{
+            font-size: 0.8rem;
+            /* background-color: rgb(38, 69, 58); */
+        }
+        .dosra{
+            width: 80%;
+
+        }
+    }
+@media screen and (width<=684px){
+                .cards{
+                    justify-content:space-between;
+                    width: 95%;
+                    flex-wrap: wrap;
+                }
+                .card1{
+                    width: 130px;
+                    height: 120px;
+                }
+        .heavy {
+    font-size: 3rem;
+
+     }
+     .short {
+    font-size: 0.75rem;
+     }
+}
+@media screen and (width<=548px){
+                .cards{
+                    justify-content:space-between;
+                    width: 95%;
+                    flex-wrap: wrap;
+                }
+                .card1{
+                    width: 110px;
+                    height: 100px;
+                }
+        .heavy {
+    font-size: 3rem;
+
+     }
+     .short {
+    font-size: 0.5rem;
+     }
+     .faa{
+        display: none;
+     }
+     .architect>h3{
+        font-size: 1.7rem;
+     }
+     .architect>img{
+        width: 90%;
+     }
+}
+@media screen and (width<=527px){
+    .dosra{
+        width: 90%;
+    }
+}
+        @media screen and (width<=473px){
+        .large{
+            font-size:3.2rem;
+            width: 50%;
+            height: auto;
+        }
+    }
+            @media screen and (width<=470px) {
+            .first{
+                width:50%;
+                flex-wrap: wrap;
+                /* background-color: brown; */
+            }
+        .firstup>div{
+            width: 170px;
+            font-size: 0.8rem;
+            /* background-color: rgb(38, 69, 58); */
+        }
+        .dosra{
+            width: 95%;
+        }
+        .architect>img{
+            width: 80%;
+        }
+        .architect>h3 {
+    margin-bottom: 5px;
+}
+    }
+@media screen and (width<=464px){
+                .cards{
+                    justify-content:space-between;
+                    width: 60%;
+                    flex-wrap: wrap;
+                }
+                .card1{
+                    margin-top: 5px;
+                    width: 110px;
+                    height: 100px;
+                }
+        .heavy {
+    font-size: 3rem;
+
+     }
+     .short {
+    font-size: 0.5rem;
+     }
+}
+    @media screen and (width<=443px){
+        .sec7{
+            width: 100%;
+        }
+        .dosra{
+            width: 100%;
+        }
+        .dosra>div{
+            width:48%;
+        }
+        .architect>button {
+            font-size: 0.8rem;
+            padding: 5px;
+        }
+    }
+@media screen and (width<=432px) {
+    .faa+div{
+        display: none;
+    }
+    .white{
+        width:70%;
+        display: flex;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+}
+    @media screen and (width<=385px){
+    .cards{
+        justify-content:space-between;
+        width: 70%;
+        flex-wrap: wrap;
+                }
+    .card1{
+        margin-top: 5px;
+        width: 110px;
+        height: 100px;
+                }
+        .heavy {
+    font-size: 3rem;
+
+     }
+     .short {
+    font-size: 0.5rem;
+     }
+        .outcircle{
+            display: none;
+        }
+        .newslikemove{
+        font-size: 6rem;
+        }
+        .large{
+            width:250px;
+            /* background-color: aqua; */
+            font-size:2rem;
+        }
+    }
+        @media screen and (width<=348px){
+            .architect>h3 {
+    /* background-color: blueviolet; */
+    font-size: 1.3rem;
+}
+            .architect>small {
+    /* background-color: blueviolet; */
+    font-size: 0.8rem;
+}
+        }
+    @media screen and (width <129px) {
+
+    .button {
+        padding: 5px 5px;
+        width: 90%;
+        padding: 7px 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    .button>diV {
+        display: none;
+    }
+
+    .center {
+        width: 55%;
+        padding: 10px;
+    }
+
+    .center>div {
+        font-size: 1rem;
+    }
+
+}
+@media screen and (width<=540px){
+    .theme+div{
+        display: none;
+    }
+}
+@media screen and (width<=404px){
+    .theme>span{
+       display: none;
+    }
+    .theme{
+        height: 50px;
+        /* background-color: brown; */
+    }
+}
+@media screen and (875px<= width<=922px){
+    .architect>img{
+        width: 90%;
+    }
+    .architect>h3{
+        font-size: 1.8rem;
+    }
+    .sec7{
+        width: 97%;
+    }
+    .dosra{
+        width: 100%;
+    }
+    .akhri{
+        padding-top: 32px;
+    }
+}
+@media screen and (width<=874px){
+.architect>img{
+    height:190px;
+}
+.architect>h3{
+    font-size: 1.8rem;
+    /* background-color: aqua; */
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+.dosra{
+    width: 70%;
+}
+}
+@media screen and (width<=647px){
+.architect>img{
+    height:150px;
+}
+.architect>h3{
+    font-size: 1.5rem;
+    /* background-color: aqua; */
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+.dosra{
+    width: 80%;
+}
+}
+@media screen and (width<=570px){
+.architect>img{
+    height:150px;
+}
+.architect>h3{
+    font-size: 1.5rem;
+    /* background-color: aqua; */
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+.dosra{
+    width: 100%;
+}
+}
+@media screen and (width<=450px){
+.dosra>div{
+    width: 48%;
+}
+}
+@media screen and (320px<= width<=392px){
+.akhri{
+    padding-top:26px;
+}
+}
+@media screen and (width<=351px){
+.akhri{
+    padding-top:0px;
+}
 }
